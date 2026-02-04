@@ -2,4 +2,4 @@
 
 This project contains the ER diagram of the database.
 
-![ER Diagram](ER-Diagram.png)
+![ER Diagram](appointment/ER-diagram.png)
